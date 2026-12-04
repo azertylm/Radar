@@ -762,7 +762,7 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteDoubleBarProps> = ({
 
             <div className="rounded-xl bg-amber-500/10 border border-amber-500/30 p-4 space-y-2 text-sm text-slate-800 dark:text-slate-200">
               <p className="font-bold text-slate-900 dark:text-white">
-                Lancement de l’abonnement payant le 7 mai
+                Début de l’abonnement payant le  7 mai 2027
               </p>
               <ul className="space-y-1.5 text-xs sm:text-sm">
                 <li className="flex items-center gap-2">
