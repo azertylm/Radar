@@ -724,7 +724,7 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteDoubleBarProps> = ({
         </div>
       )}
 
-      {/* MODALE : ABONNEMENT ALPHABETTE (Lancement le 7 mai : 15 € / an ou 40 € / an) */}
+      {/* MODALE : ABONNEMENT ALPHABETTE (Lancement le 7 mai : 15 € / an par application) */}
       {activeModal === 'subscription' && (
         <div
           role="dialog"
@@ -769,12 +769,6 @@ export const AlphabetteDoubleBar: React.FC<AlphabetteDoubleBarProps> = ({
                   <Check className="w-4 h-4 text-amber-500 shrink-0" />
                   <span>
                     <strong>15 € / an</strong> pour une application au choix (ex. Radar)
-                  </span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-amber-500 shrink-0" />
-                  <span>
-                    <strong>40 € / an</strong> pour toutes les applications de la suite Alphabette
                   </span>
                 </li>
               </ul>
