@@ -11,7 +11,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { AgendaTab } from './components/AgendaTab';
-import { AlphabetteDoubleBar } from './components/AlphabetteDoubleBar';
+
 import { CatchupTab } from './components/CatchupTab';
 import { ContentDetailModal } from './components/ContentDetailModal';
 import { ExplorerTab } from './components/ExplorerTab';
@@ -547,19 +547,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col overflow-x-clip bg-slate-50 dark:bg-[#0B0D13] text-slate-900 dark:text-slate-100 pb-20 md:pb-12">
-      {/* DOUBLE BARRE ALPHABETTE (Style Info Perso, dimensions fixes en px) */}
-      <AlphabetteDoubleBar
-        appTitle="Radar"
-        appSubtitle="ASSISTANT ANTI-FOMO"
-        isDark={isDark}
-        onToggleTheme={() => setIsDark((prev) => !prev)}
-        isBigMode={isBigMode}
-        onToggleBigMode={handleToggleBigMode}
-        isSimpleMode={isSimpleMode}
-        onToggleSimpleMode={handleToggleSimpleMode}
-        onNavigateHome={() => setActiveTab('radar')}
-        onShowToast={showToast}
-      />
+
 
       {/* FLOATING TOAST FEEDBACK */}
       {toastMessage && (
